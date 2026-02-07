@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Walentynki ❤️</title>
+<style>
+body {
+  background: #ffe6eb;
+  font-family: Arial;
+  text-align: center;
+  height: 100vh;
+}
+button {
+  font-size: 24px;
+  padding: 15px 30px;
+  margin: 20px;
+  border-radius: 15px;
+  border: none;
+}
+#tak {
+  background: #ff4d6d;
+  color: white;
+}
+#nie {
+  position: absolute;
+  background: #ccc;
+}
+</style>
+</head>
+
+<body>
+<h1>Czy zostaniesz moją Walentynką? ❤️</h1>
+
+<button id="tak" onclick="pokaz()">TAK ❤️</button>
+<button id="nie">NIE</button>
+
+<div id="zdjecia" style="display:none;">
+  <h2>Kocham Cię ❤️</h2>
+  <img src="https://picsum.photos/300">
+  <img src="https://picsum.photos/301">
+</div>
+
+<script>
+const nie = document.getElementById("nie");
+nie.addEventListener("mouseover", () => {
+  nie.style.left = Math.random() * 80 + "vw";
+  nie.style.top = Math.random() * 80 + "vh";
+});
+
+function pokaz() {
+  document.body.innerHTML = document.getElementById("zdjecia").innerHTML;}
+</script>
+</body>
+</html> 
